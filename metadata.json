@@ -1,0 +1,6 @@
+{
+  "name": "もしもしおたすけ (Moshimoshi Otasuke)",
+  "description": "Senior neighborhood errand and face-to-face well-being care mobile application prototype in Shimizu Ward, Shizuoka City, Japan.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Noto Sans KR', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #EEF2F6;
+    color: #1E293B;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-jp {
+  font-family: 'Noto Sans JP', 'Noto Sans KR', sans-serif;
+}
+
+.font-kr {
+  font-family: 'Noto Sans KR', 'Noto Sans JP', sans-serif;
+}
+
+/* Custom subtle mobile scrollbar inside the smartphone frame */
+.mobile-scroll::-webkit-scrollbar {
+  width: 3px;
+}
+.mobile-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.mobile-scroll::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.25);
+  border-radius: 9999px;
+}
+
+@keyframes routeDash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.animate-route-dash {
+  animation: routeDash 1.4s linear infinite;
+}
+
+@keyframes wavePulse {
+  0%, 100% {
+    transform: scaleY(0.45);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-wave {
+  animation: wavePulse 1.1s ease-in-out infinite;
+  transform-origin: center;
+}
